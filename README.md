@@ -27,7 +27,7 @@ Architecture Diagram:
 
  Project Structure:
 
- Hands-On-Project/
+! Hands-On-Project/
 ├── 📄 .env                              # AWS credentials (create this!)
 ├── 📊 data/                             # Sample datasets
 │   ├── raw/                             # Raw CSV files
